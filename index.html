@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="What's For Dinner — your daily meal inspiration.">
+  <title>What's For Dinner</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="What's For Dinner home">
+      <span class="brand-mark"><i class="fa fa-cutlery"></i></span>
+      <span><h1>What's For Dinner</h1><p>Your daily meal inspiration</p></span>
+    </a>
+    <nav class="top-actions" aria-label="Main actions">
+      <button class="icon-btn" id="favoritesBtn" aria-label="Saved recipes" title="Saved recipes"><i class="fa fa-bookmark"></i><span class="count" id="favCount">0</span></button>
+      <button class="icon-btn" id="historyBtn" aria-label="Recently viewed" title="Recently viewed"><i class="fa fa-history"></i></button>
+      <button class="icon-btn" id="settingsBtn" aria-label="About" title="About"><i class="fa fa-cog"></i></button>
+      <span class="avatar"><img src="images/chef-avatar.jpg" alt="Profile avatar"></span>
+    </nav>
+  </header>
+  <main class="page">
+    <section class="recipe-card" aria-live="polite">
+      <div class="visual-panel">
+        <img id="mealImage" src="images/caesar-salad.webp" alt="Caesar Salad">
+        <div class="rating-pill"><i class="fa fa-star"></i><strong id="rating">4.4</strong><span id="reviews">(198 reviews)</span></div>
+        <div class="quick-stats">
+          <div><i class="fa fa-clock-o stat-icon orange"></i><small>Prep Time</small><strong id="prepTime">15 min</strong></div>
+          <div><i class="fa fa-fire stat-icon red"></i><small>Cook Time</small><strong id="cookTime">0 min</strong></div>
+          <div><i class="fa fa-users stat-icon blue"></i><small>Servings</small><strong id="servings">2 people</strong></div>
+        </div>
+      </div>
+      <div class="details-panel">
+        <div class="recipe-heading">
+          <div class="heading-copy">
+            <div class="pills"><span id="difficulty" class="pill easy">Easy</span><span id="category" class="pill category">Mediterranean</span></div>
+            <h2 id="mealName">Caesar Salad</h2><p id="description">Crisp romaine lettuce with creamy Caesar dressing</p>
+          </div>
+          <div class="recipe-actions">
+            <button id="saveBtn" class="square-btn" aria-label="Save recipe" title="Save recipe"><i class="fa fa-bookmark-o"></i></button>
+            <button id="shareBtn" class="square-btn" aria-label="Share recipe" title="Share recipe"><i class="fa fa-share-alt"></i></button>
+          </div>
+        </div>
+        <div class="notice-slot">
+          <div class="notice" id="notice" role="status" aria-live="polite"></div>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Recipe details">
+          <button class="tab active" data-tab="ingredients" role="tab" aria-selected="true"><i class="fa fa-list-ul"></i><span>Ingredients</span></button>
+          <button class="tab" data-tab="instructions" role="tab" aria-selected="false"><i class="fa fa-book"></i><span>Instructions</span></button>
+          <button class="tab" data-tab="nutrition" role="tab" aria-selected="false"><i class="fa fa-pie-chart"></i><span>Nutrition</span></button>
+          <button class="tab" data-tab="tips" role="tab" aria-selected="false"><i class="fa fa-lightbulb-o"></i><span>Chef's Tips</span></button>
+        </div>
+        <div class="content-area" id="contentArea" role="tabpanel"></div>
+        <footer class="card-footer"><button class="primary-btn" id="randomBtn"><i class="fa fa-refresh"></i> Try Another Recipe</button></footer>
+      </div>
+    </section>
+</main>
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head"><h3 id="modalTitle">Saved recipes</h3><button class="close-btn" id="closeModal" aria-label="Close"><i class="fa fa-times"></i></button></div>
+      <div id="modalContent"></div>
+    </section>
+  </div>
+  <script src="js/index.js"></script>
+</body>
+</html>

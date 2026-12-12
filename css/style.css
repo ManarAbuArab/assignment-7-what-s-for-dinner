@@ -1,0 +1,77 @@
+@font-face {
+  font-family: "FontAwesome";
+  src: url("../webfonts/fontawesome-webfont.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+.fa { display:inline-block; font:normal normal normal 14px/1 FontAwesome; font-size:inherit; -webkit-font-smoothing:antialiased; }
+.fa-exclamation-triangle:before{content:"\f071"}.fa-cutlery:before{content:"\f0f5"}.fa-bookmark:before{content:"\f02e"}.fa-bookmark-o:before{content:"\f097"}.fa-history:before{content:"\f1da"}.fa-cog:before{content:"\f013"}.fa-user:before{content:"\f007"}.fa-star:before{content:"\f005"}.fa-clock-o:before{content:"\f017"}.fa-fire:before{content:"\f06d"}.fa-users:before{content:"\f0c0"}.fa-share-alt:before{content:"\f1e0"}.fa-list-ul:before{content:"\f0ca"}.fa-book:before{content:"\f02d"}.fa-pie-chart:before{content:"\f200"}.fa-lightbulb-o:before{content:"\f0eb"}.fa-refresh:before{content:"\f021"}.fa-times:before{content:"\f00d"}.fa-check:before{content:"\f00c"}.fa-heart:before{content:"\f004"}.fa-leaf:before{content:"\f06c"}.fa-tint:before{content:"\f043"}.fa-cube:before{content:"\f1b2"}
+:root{--coral:#ff604d;--coral-dark:#f34543;--ink:#172033;--muted:#69758a;--cream:#fff9ed;--line:#e6e8ed;--soft:#fff6e8}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(115deg,#fff8ed 0%,#fffdf4 100%);color:var(--ink);font-family:Arial,Helvetica,sans-serif;min-height:100vh}
+.topbar{height:86px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 max(5%,calc((100% - 1230px)/2));box-shadow:0 1px 4px #24304418;border-bottom:1px solid #f0e7d8}
+.brand{display:flex;align-items:center;gap:13px}.brand-mark{width:49px;height:49px;border-radius:50%;background:linear-gradient(135deg,#ff7650,#ff4549);color:#fff;display:grid;place-items:center;font-size:27px;box-shadow:0 5px 12px #ff604d30}
+.brand h1{font-size:24px;line-height:1.1;margin:0;font-weight:900;letter-spacing:-.5px}.brand p{margin:4px 0 0;color:#718096;font-size:13px}
+.top-actions{display:flex;align-items:center;gap:17px}.icon-btn{border:0;background:transparent;color:#4d596c;font-size:25px;cursor:pointer;position:relative;padding:6px}.icon-btn:hover{color:var(--coral)}.count{position:absolute;top:-1px;right:-5px;background:var(--coral);color:white;border-radius:20px;font-size:10px;padding:1px 5px;display:none}.avatar{height:40px;width:40px;border:2px solid #f5a54e;border-radius:50%;display:grid;place-items:center;font-size:22px;background:#fff4df}
+.page{max-width:1230px;margin:32px auto 0;padding:0 0 28px}.recipe-card{height: min(750px,calc(100vh - 145px));min-height:650px;display:grid;grid-template-columns:40% 60%;background:#fff;border:1px solid #ffe2c2;border-radius:24px;overflow:hidden;box-shadow:0 12px 22px #493b251c}
+.visual-panel{position:relative;min-height:100%;background:#f4eee5;overflow:hidden}.visual-panel>img{width:100%;height:100%;object-fit:cover;display:block}.rating-pill{position:absolute;top:24px;left:24px;background:#fff;border-radius:30px;padding:10px 16px;display:flex;align-items:center;gap:8px;font-size:13px;box-shadow:0 4px 12px #0000000c}.rating-pill .star{color:#ffc44d;font-size:20px}.rating-pill strong{font-size:15px}.rating-pill span:last-child{color:#718096}
+.quick-stats{position:absolute;left:24px;right:24px;bottom:24px;background:#ffffffed;backdrop-filter:blur(8px);border-radius:17px;padding:19px 12px;display:grid;grid-template-columns:repeat(3,1fr);text-align:center;box-shadow:0 8px 22px #00000012}.quick-stats div{display:flex;align-items:center;flex-direction:column;gap:3px}.stat-icon{font-size:24px;font-weight:900;line-height:1.1}.orange{color:#ff7650}.red{color:#ff4e4e}.blue{color:#4778ed}.quick-stats small{font-size:12px;color:#738096}.quick-stats strong{font-size:14px;margin-top:2px}
+.details-panel{padding:36px 48px 28px 40px;display:flex;flex-direction:column;min-width:0}.recipe-heading{display:flex;justify-content:space-between;gap:18px;min-height:128px}.heading-copy{min-width:0}.pills{display:flex;gap:10px;margin:0 0 12px}.pill{border-radius:20px;padding:5px 13px;font-size:12px;line-height:1}.easy{background:#d9f8e7;color:#16874b}.medium{background:#fff0cf;color:#a86a12}.hard{background:#ffe0e0;color:#c43f3f}.category{background:#e1edff;color:#2863d7}.recipe-heading h2{font-size:35px;line-height:1.1;margin:0 0 8px;font-weight:900;letter-spacing:-.7px}.recipe-heading p{font-size:17px;color:#5f6b80;margin:0;line-height:1.45}.recipe-actions{display:flex;gap:8px;flex-shrink:0}.square-btn{width:48px;height:48px;border:0;border-radius:12px;background:#fff0d9;color:#fa594b;font-size:25px;cursor:pointer}.square-btn:hover,.square-btn.saved{background:#ffe0d8}.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;border-bottom:1px solid var(--line);margin-top:18px}.tab{border:0;border-bottom:2px solid transparent;background:transparent;padding:14px 5px 13px;color:#6b7486;font-family:inherit;font-size:15px;font-weight:700;cursor:pointer;white-space:nowrap}.tab span{margin-left:5px}.tab:hover,.tab.active{color:var(--coral-dark)}.tab.active{border-bottom-color:var(--coral-dark)}
+.content-area{flex:1;min-height:0;overflow:auto;padding:24px 0 18px;scrollbar-color:#ffd2c5 transparent;scrollbar-width:thin}.ingredient-list{list-style:none;margin:0;padding:22px 24px;background:linear-gradient(120deg,#fff8eb,#fffbed);border-radius:16px}.ingredient-list li{display:flex;align-items:center;gap:13px;margin:0 0 12px;font-size:15px;color:#344258}.ingredient-list li:last-child{margin-bottom:0}.number{height:25px;width:25px;border-radius:50%;background:#ff704d;color:white;display:grid;place-items:center;font-size:12px;font-weight:800;flex-shrink:0}
+.steps{display:flex;flex-direction:column;gap:15px}.step{display:flex;align-items:flex-start;gap:16px;padding:3px 0 10px;color:#455168;line-height:1.55;font-size:15px}.step-num{height:47px;min-width:47px;border-radius:14px;background:#ff704d;color:#fff;display:grid;place-items:center;font-size:18px;font-weight:900}
+.nutrition-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.nutrition-item{background:#f7f8fb;border-radius:13px;padding:17px 16px;display:flex;align-items:center;gap:12px}.nutrition-icon{height:40px;width:40px;border-radius:11px;display:grid;place-items:center;font-size:19px;background:#ffedd8;color:#ff654e}.nutrition-item:nth-child(2) .nutrition-icon{background:#e0edff;color:#4778ed}.nutrition-item:nth-child(3) .nutrition-icon{background:#fff2c5;color:#c38b2f}.nutrition-item:nth-child(4) .nutrition-icon{background:#ffe1e1;color:#e34e4e}.nutrition-item:nth-child(5) .nutrition-icon{background:#ddf8e7;color:#35a45c}.nutrition-item:nth-child(6) .nutrition-icon{background:#f9e3f0;color:#c04f91}.nutrition-item span{font-size:14px;color:#435067}.nutrition-item strong{margin-left:auto;font-size:18px;white-space:nowrap}
+.tips{display:flex;flex-direction:column;gap:15px}.tip{padding:20px 18px;border-radius:13px;background:#fffaec;border-left:4px solid #ffbd50;color:#40506a;display:flex;gap:13px;align-items:center;font-size:15px}.tip-mark{height:21px;width:21px;border-radius:50%;background:#e9823c;color:#fff;display:grid;place-items:center;font-size:13px;flex-shrink:0}
+.card-footer{border-top:1px solid var(--line);padding-top:22px;min-height:74px}.notice{font-size:12px;color:#d64b45;margin:0 0 8px;min-height:0}.notice:empty{display:none}.notice.warning{padding:12px 14px;background:#fff0f0;border-left:4px solid #ff5656;border-radius:9px}.primary-btn{border:0;border-radius:12px;padding:14px 23px;background:linear-gradient(110deg,#ff704c,#ff4147);color:#fff;font-family:inherit;font-size:14px;font-weight:800;cursor:pointer;box-shadow:0 7px 13px #f45a4b28}.primary-btn:hover{transform:translateY(-1px);box-shadow:0 9px 17px #f45a4b38}.primary-btn span{font-size:18px;margin-right:7px}.page-note{text-align:center;color:#9a9b9b;font-size:12px;margin:20px 0}
+.modal-backdrop{position:fixed;inset:0;background:#14203370;display:grid;place-items:center;padding:20px;z-index:10}.hidden{display:none}.modal{background:#fff;border-radius:18px;width:min(520px,100%);max-height:80vh;overflow:auto;padding:22px;box-shadow:0 20px 60px #17203345}.modal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}.modal-head h3{margin:0;font-size:21px}.close-btn{border:0;background:#f3f4f6;border-radius:50%;height:34px;width:34px;font-size:24px;cursor:pointer}.modal-row{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #eee}.modal-row img{width:58px;height:58px;object-fit:cover;border-radius:10px}.modal-row button{margin-left:auto;border:0;background:#fff0e8;color:#e74d43;padding:8px 11px;border-radius:8px;cursor:pointer}.empty-state{padding:28px;text-align:center;color:#758096}
+@media(max-width:1000px){.page{margin:22px 20px 0}.recipe-card{grid-template-columns:38% 62%;height:calc(100vh - 130px)}.details-panel{padding:28px 28px 22px}.recipe-heading h2{font-size:30px}.tab{font-size:13px}.tab span{margin-left:2px}.quick-stats{left:15px;right:15px}.quick-stats small{font-size:11px}}
+@media(max-width:720px){.topbar{height:76px;padding:0 18px}.brand-mark{height:43px;width:43px}.brand h1{font-size:19px}.brand p{font-size:11px}.top-actions{gap:8px}.icon-btn{font-size:21px}.avatar{height:34px;width:34px}.page{margin:16px 12px 0}.recipe-card{height:auto;min-height:0;display:flex;flex-direction:column;border-radius:18px}.visual-panel{height:360px;min-height:360px}.visual-panel>img{object-position:center 48%}.quick-stats{bottom:14px;left:14px;right:14px;padding:13px 8px}.rating-pill{top:14px;left:14px}.details-panel{padding:24px 20px 20px;min-height:600px}.recipe-heading{min-height:0}.recipe-heading h2{font-size:29px}.recipe-heading p{font-size:14px}.square-btn{width:40px;height:40px}.tabs{margin-top:22px;gap:0}.tab{font-size:12px;padding:13px 1px}.tab span{display:block;margin:4px 0 0}.content-area{min-height:260px;max-height:340px}.nutrition-grid{gap:9px}.nutrition-item{padding:12px 10px;gap:7px}.nutrition-item strong{font-size:15px}.nutrition-item span{font-size:12px}.ingredient-list{padding:18px}.card-footer{padding-top:17px}.primary-btn{width:100%}}
+@media(max-width:390px){.brand{gap:8px}.brand h1{font-size:17px}.top-actions{gap:3px}.top-actions .icon-btn{padding:4px}.avatar{display:none}.details-panel{padding-left:15px;padding-right:15px}.recipe-heading h2{font-size:25px}.recipe-actions{gap:5px}.square-btn{width:36px;height:36px}.nutrition-item{flex-wrap:wrap}.nutrition-item strong{width:100%;margin-left:47px}}
+
+
+/* Header alignment and profile image only — preserve the original colors and typography */
+.brand { text-decoration: none; color: var(--ink); }
+.brand h1 { color: var(--ink); text-decoration: none; }
+.brand p { color: #718096; }
+.top-actions { display: flex; align-items: center; justify-content: flex-end; gap: 22px; }
+.avatar {
+  width: 40px;
+  height: 40px;
+  display: block;
+  overflow: hidden;
+  border: 2px solid #f5a54e;
+  border-radius: 50%;
+  background: #fff4df;
+  padding: 2px;
+}
+.avatar img { display:block; width:100%; height:100%; object-fit:cover; border-radius:50%; }
+.notice-slot { margin: 18px 0 0; }
+.notice.warning {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 12px 15px;
+  min-height: 72px;
+  border-left: 4px solid #ff5656;
+  border-radius: 9px;
+  background: #fff0f0;
+  color: #d64b45;
+}
+.notice-icon { flex: 0 0 25px; text-align:center; color:#ff4b4b; font-size:18px; }
+.notice-copy { display:flex; flex-direction:column; gap:2px; }
+.notice-copy strong { color:#b4232b; font-size:14px; }
+.notice-copy > span { color:#d64b45; font-size:12px; }
+.square-btn { transition: transform .2s ease, background-color .2s ease, box-shadow .2s ease; }
+.square-btn:hover { transform: translateY(-2px); background:#ffe0d8; box-shadow:0 5px 12px #ff604d22; }
+@media(max-width:720px) {
+  .top-actions { gap:8px; }
+  .avatar { width:34px; height:34px; }
+}
+
+
+/* Keep the recipe's visual panel and its overlays present when the meal changes. */
+.recipe-card { grid-template-columns: minmax(0, 40%) minmax(0, 60%); }
+.visual-panel { min-width: 0; }
+.visual-panel > img { display: block; }
+.rating-pill, .quick-stats { z-index: 1; }
+.details-panel { min-height: 0; }
